@@ -16,7 +16,7 @@ nav{
     gap: 20px;
     border : 2px solid brown;
     border-radius : 70px;
-    width: 800px;
+    width: 650px;
     margin: auto;
     backdrop-filter: blur(8px);
 }
